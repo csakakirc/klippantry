@@ -31,6 +31,10 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 .venv/bin/python -m unittest discover tests && node tests/i18n.mjs && node tests/live.mjs && node tests/tuning.mjs && node tests/panels.mjs && node tests/vibration.mjs
 ```
 
+[tests/README.md](tests/README.md) explains the other tests: the pages in a browser, a virtual printer, your
+own USB or CAN board, and the installer. [tests/COVERAGE.md](tests/COVERAGE.md) lists every feature and what
+tests it; update it with a new test.
+
 ## Bug reports
 
 Name the printer's board, the Klipper version and the steps. Before you attach logs or
